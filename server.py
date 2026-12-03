@@ -120,7 +120,10 @@ MAIL_TOTAL = None                             # made in main(), after .env is re
 
 # What the web server may hand out as files. Everything else in the folder is private.
 PAGES = {"index.html", "what-is-freedom.html", "what-is-freedom-plain.html"}  # served without ".html" (clean_path)
-PUBLIC_FILES = PAGES | {"docs/data.md"}
+# A page translated in full has its own file beside the English one: what-is-freedom.bg.html is what
+# /bg/what-is-freedom shows. A page without such a file is shown in English.
+TRANSLATED_PAGES = {name for name in os.listdir(ROOT) if re.match(r"^[\w-]+\.[a-z]{2}\.html$", name) and f"{name[:-8]}.html" in PAGES}
+PUBLIC_FILES = PAGES | TRANSLATED_PAGES | {"docs/data.md"}
 PUBLIC_DIRS = {"css", "js", "img", "vendor"}
 PUBLIC_EXT = {".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".gif", ".webp", ".ico", ".woff2"}
 
@@ -617,7 +620,8 @@ class Handler(SimpleHTTPRequestHandler):
             short = "" if name == "index.html" else name[:-len(".html")]
             return self.redirect(f"{prefix}/{short}{query}", 301)
         if f"{name}.html" in PAGES and name != "index":
-            self.path = f"/{name}.html{query}"
+            translated = f"{name}.{self.lang}.html"
+            self.path = f"/{translated if translated in TRANSLATED_PAGES else name + '.html'}{query}"
         return True
 
     def redirect(self, location, status=302):
