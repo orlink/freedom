@@ -578,8 +578,8 @@
       "longName": "Individual accountability",
       "description": "Voters should choose between individual candidates (single-member districts or fully open lists), not only party lists, so that each representative is personally accountable to them.",
       "bg": {
-        "name": "Лична отговорност",
-        "longName": "Лична отговорност"
+        "name": "Лична отчетност",
+        "longName": "Лична отчетност"
       }
     },
     "recall": {
