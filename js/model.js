@@ -331,7 +331,7 @@ const VERDICT = {
   // "Във" before a word starting with в or ф ("Във Варна"). Without a place the sentence starts with a capital.
   bg: {
     where: place => `${/^[вфВФ]/.test(place) ? 'Във' : 'В'} ${place} `,
-    all: (w, free) => cap(`${w}сте свободни ${free}: на всяко равнище, което картата обхваща.`),
+    all: (w, free) => cap(`${w}сте свободни ${free}: на всяко ниво, което картата обхваща.`),
     none: (w, notFree) => cap(`${w}за ${notFree} решават други.`),
     both: (w, free, notFree) => cap(`${w}сте свободни ${free}, но за ${notFree} решават други.`),
   },
