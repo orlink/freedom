@@ -13,7 +13,7 @@
       "id": "individual",
       "name": "Individual",
       "bg": {
-        "name": "Лични"
+        "name": "Индивидуални"
       }
     },
     {
@@ -39,7 +39,7 @@
       "kind": "sphere",
       "description": "Decisions about one's own life, body, property and time.",
       "bg": {
-        "name": "Лични"
+        "name": "Индивидуални"
       },
       "group": "individual"
     },
