@@ -6183,7 +6183,7 @@
               {
                 "type": "individual_vote",
                 "status": "no",
-                "explanation": "Voters must first choose a party list in a single municipality-wide electoral district of up to 61 seats, and the larger the district, the less each councillor answers to particular voters. A preference for a candidate is optional, and only one is allowed, with no ranking as in the single transferable vote. A vote without a preference counts as a preference for the first candidate on the list, which, together with the 7% threshold, makes it almost impossible to replace that candidate.",
+                "explanation": "Voters must first choose a party list in a single municipality-wide electoral district of up to 61 seats, and the larger the district, the less each councillor answers to particular voters. A preference for a candidate is optional, and only one is allowed, with no ranking as in the Single Transferable Vote. A vote without a preference counts as a preference for the first candidate on the list, which, together with the 7% threshold, makes it almost impossible to replace that candidate.",
                 "laws": [
                   "ec"
                 ],
@@ -6333,7 +6333,7 @@
                         "ref": "Article 453(3)",
                         "text": "Parties and coalitions that have received votes not fewer than the municipal electoral quota are entitled to take part in the allocation of seats.",
                         "fix": "(repealed)",
-                        "why": "Under the single transferable vote seats go to candidates, so no list threshold is needed.",
+                        "why": "Under the Single Transferable Vote seats go to candidates, so no list threshold is needed.",
                         "original": "(3) Право на участие при разпределяне на мандатите имат партиите и коалициите, получили гласове не по-малко от общинската избирателна квота.",
                         "bg": {
                           "ref": "Чл. 453, ал. 3",
@@ -7208,7 +7208,7 @@
               {
                 "type": "individual_vote",
                 "status": "no",
-                "explanation": "Voters must first choose a party list in large multi-member districts of up to 19 seats. A preference for a candidate is optional. Only one preference is allowed, with no ranking as in the single transferable vote; a ballot with more than one counts for the list only. A vote without a preference counts as a preference for the first candidate on the list, which, together with the 7% threshold, makes it almost impossible to replace that candidate. In practice, only about 3% of members of parliament have been elected thanks to preference votes.",
+                "explanation": "Voters must first choose a party list in large multi-member districts of up to 19 seats. A preference for a candidate is optional. Only one preference is allowed, with no ranking as in the Single Transferable Vote; a ballot with more than one counts for the list only. A vote without a preference counts as a preference for the first candidate on the list, which, together with the 7% threshold, makes it almost impossible to replace that candidate. In practice, only about 3% of members of parliament have been elected thanks to preference votes.",
                 "laws": [
                   "const",
                   "ec"
@@ -7221,7 +7221,7 @@
                         "ref": "Article 246(1)",
                         "text": "Elections for members of parliament are held under a proportional electoral system, with candidate lists of parties and coalitions, or of initiative committees, registered in multi-member constituencies.",
                         "fix": "Elections for members of parliament are held under the single transferable vote, in multi-member constituencies of three to five seats.",
-                        "why": "Replaces party lists with the single transferable vote in districts of 3 to 5 seats.",
+                        "why": "Replaces party lists with the Single Transferable Vote in districts of 3 to 5 seats.",
                         "original": "(1) Изборите за народни представители се произвеждат по пропорционална изборна система с регистрирани в многомандатни изборни райони кандидатски листи на:",
                         "bg": {
                           "ref": "Чл. 246, ал. 1",
@@ -7384,7 +7384,7 @@
                         "ref": "Article 297(2)",
                         "text": "Parties and coalitions that have received at least 4 per cent of the valid votes in the country and abroad, excluding the votes under Article 279(1), item 6, are entitled to take part in the allocation of seats at national level.",
                         "fix": "(repealed)",
-                        "why": "Removes the 4% threshold, so no votes are lost. Neither the Netherlands nor Ireland has a legal threshold. With the single transferable vote in districts of 3 to 5 seats (see Individual accountability), seats are won in each district by reaching its quota, with votes transferred instead of lost.",
+                        "why": "Removes the 4% threshold, so no votes are lost. Neither the Netherlands nor Ireland has a legal threshold. With the Single Transferable Vote in districts of 3 to 5 seats (see Individual accountability), seats are won in each district by reaching its quota, with votes transferred instead of lost.",
                         "original": "(2) Право на участие при разпределяне на мандатите на национално ниво имат партиите и коалициите, получили не по-малко от 4 на сто от действителните гласове в страната и извън страната, с изключение на гласовете по чл. 279, ал. 1, т. 6.",
                         "bg": {
                           "ref": "Чл. 297, ал. 2",
