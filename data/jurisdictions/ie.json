@@ -2354,7 +2354,7 @@
       "summary": "No separate regime per entrance; the whole development's management company decides."
     },
     "neighbourhood": {
-      "summary": "A neighbourhood has no public decision-making body and no local referendum. Residents elect, by single transferable vote, several councillors for a local electoral area that covers more than their neighbourhood.",
+      "summary": "A neighbourhood has no public decision-making body and no local referendum. Residents elect, by Single Transferable Vote, several councillors for a local electoral area that covers more than their neighbourhood.",
       "direct": {
         "mechanisms": [
           {
@@ -2624,7 +2624,7 @@
               {
                 "type": "local_districts",
                 "status": "yes",
-                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the single transferable vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
+                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the Single Transferable Vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
                 "laws": [
                   "lga2001",
                   "lea2018",
@@ -3082,7 +3082,7 @@
               {
                 "type": "local_districts",
                 "status": "yes",
-                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the single transferable vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
+                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the Single Transferable Vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
                 "laws": [
                   "lga2001",
                   "lea2018",
@@ -3539,7 +3539,7 @@
               {
                 "type": "local_districts",
                 "status": "yes",
-                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the single transferable vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
+                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the Single Transferable Vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
                 "laws": [
                   "lga2001",
                   "lea2018",
@@ -3971,7 +3971,7 @@
               {
                 "type": "individual_vote",
                 "status": "yes",
-                "explanation": "Members are elected by proportional representation with the single transferable vote: voters rank individual candidates.",
+                "explanation": "Members are elected by proportional representation with the Single Transferable Vote: voters rank individual candidates.",
                 "laws": [
                   "lga2001",
                   "ea1992"
@@ -4019,7 +4019,7 @@
               {
                 "type": "local_districts",
                 "status": "yes",
-                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the single transferable vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
+                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the Single Transferable Vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
                 "laws": [
                   "lga2001",
                   "lea2018",
@@ -4145,7 +4145,7 @@
               {
                 "type": "proportional_representation",
                 "status": "yes",
-                "explanation": "Members are elected by proportional representation with the single transferable vote.",
+                "explanation": "Members are elected by proportional representation with the Single Transferable Vote.",
                 "laws": [
                   "lga2001",
                   "ler1995"
@@ -4200,7 +4200,7 @@
       }
     },
     "county": {
-      "summary": "City and county councils are the main local authorities: elected by single transferable vote, with some control over the local property tax rate. There is no citizen-initiated local referendum and, except in Limerick, the executive is an appointed chief executive.",
+      "summary": "City and county councils are the main local authorities: elected by Single Transferable Vote, with some control over the local property tax rate. There is no citizen-initiated local referendum and, except in Limerick, the executive is an appointed chief executive.",
       "direct": {
         "mechanisms": [
           {
@@ -4463,7 +4463,7 @@
               {
                 "type": "individual_vote",
                 "status": "yes",
-                "explanation": "Councillors are elected by proportional representation with the single transferable vote: voters rank individual candidates.",
+                "explanation": "Councillors are elected by proportional representation with the Single Transferable Vote: voters rank individual candidates.",
                 "laws": [
                   "lga2001",
                   "ea1992"
@@ -4511,7 +4511,7 @@
               {
                 "type": "local_districts",
                 "status": "yes",
-                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the single transferable vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
+                "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the Single Transferable Vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
                 "laws": [
                   "lga2001",
                   "lea2018",
@@ -4637,7 +4637,7 @@
               {
                 "type": "proportional_representation",
                 "status": "yes",
-                "explanation": "Members are elected by proportional representation with the single transferable vote.",
+                "explanation": "Members are elected by proportional representation with the Single Transferable Vote.",
                 "laws": [
                   "lga2001",
                   "ler1995"
@@ -4849,7 +4849,7 @@
       "summary": "Ireland is a unitary state; there is no state level."
     },
     "country": {
-      "summary": "Every constitutional change needs a referendum, decided by a simple majority with no turnout quorum. But only parliament can start one; citizens cannot. The Dáil is elected by single transferable vote in 3- to 5-seat constituencies.",
+      "summary": "Every constitutional change needs a referendum, decided by a simple majority with no turnout quorum. But only parliament can start one; citizens cannot. The Dáil is elected by Single Transferable Vote in 3- to 5-seat constituencies.",
       "direct": {
         "mechanisms": [
           {
@@ -5235,7 +5235,7 @@
               {
                 "type": "individual_vote",
                 "status": "yes",
-                "explanation": "Members are elected by proportional representation with the single transferable vote.",
+                "explanation": "Members are elected by proportional representation with the Single Transferable Vote.",
                 "laws": [
                   "bunreacht",
                   "ea1992"
@@ -5325,7 +5325,7 @@
               {
                 "type": "proportional_representation",
                 "status": "yes",
-                "explanation": "Seats are shared by the single transferable vote with no legal threshold. With three to five seats per constituency, a candidate needs a quota of 25% of the local vote in a 3-seater and about 17% in a 5-seater, so small parties win fewer seats than their national share; but because transfers carry votes on to the voter's next choice, most votes still help elect someone.",
+                "explanation": "Seats are shared by the Single Transferable Vote with no legal threshold. With three to five seats per constituency, a candidate needs a quota of 25% of the local vote in a 3-seater and about 17% in a 5-seater, so small parties win fewer seats than their national share; but because transfers carry votes on to the voter's next choice, most votes still help elect someone.",
                 "laws": [
                   "bunreacht",
                   "ea1992"
@@ -5422,7 +5422,7 @@
               {
                 "type": "individual_vote",
                 "status": "partial",
-                "explanation": "The Dáil, elected by single transferable vote, nominates the Taoiseach and approves the other ministers; voters do not choose them directly (Art. 13.1).",
+                "explanation": "The Dáil, elected by Single Transferable Vote, nominates the Taoiseach and approves the other ministers; voters do not choose them directly (Art. 13.1).",
                 "laws": [
                   "bunreacht"
                 ],
@@ -5447,7 +5447,7 @@
       }
     },
     "union": {
-      "summary": "The European citizens' initiative is not binding. Irish MEPs are elected by single transferable vote in regional constituencies.",
+      "summary": "The European citizens' initiative is not binding. Irish MEPs are elected by Single Transferable Vote in regional constituencies.",
       "direct": {
         "mechanisms": [
           {
@@ -5566,7 +5566,7 @@
               {
                 "type": "individual_vote",
                 "status": "yes",
-                "explanation": "Irish MEPs are elected by proportional representation with the single transferable vote: voters rank individual candidates.",
+                "explanation": "Irish MEPs are elected by proportional representation with the Single Transferable Vote: voters rank individual candidates.",
                 "laws": [
                   "epea1997"
                 ],
@@ -5604,7 +5604,7 @@
               {
                 "type": "proportional_representation",
                 "status": "partial",
-                "explanation": "Ireland's 14 MEPs are elected by single transferable vote in three constituencies of four or five seats, so a candidate needs about 17–20% of the local vote; and seats per country are allocated degressively, so smaller countries get more seats per voter.",
+                "explanation": "Ireland's 14 MEPs are elected by Single Transferable Vote in three constituencies of four or five seats, so a candidate needs about 17–20% of the local vote; and seats per country are allocated degressively, so smaller countries get more seats per voter.",
                 "laws": [
                   "epea1997"
                 ],
@@ -5634,7 +5634,7 @@
       },
       "levels": {
         "county": {
-          "summary": "Limerick City and County Council is elected by single transferable vote, and since 2024 Limerick also elects its mayor directly. There is no citizen-initiated local referendum.",
+          "summary": "Limerick City and County Council is elected by Single Transferable Vote, and since 2024 Limerick also elects its mayor directly. There is no citizen-initiated local referendum.",
           "direct": {
             "mechanisms": [
               {
@@ -5881,7 +5881,7 @@
                   {
                     "type": "individual_vote",
                     "status": "yes",
-                    "explanation": "Councillors are elected by proportional representation with the single transferable vote: voters rank individual candidates.",
+                    "explanation": "Councillors are elected by proportional representation with the Single Transferable Vote: voters rank individual candidates.",
                     "laws": [
                       "lga2001",
                       "ea1992"
@@ -5929,7 +5929,7 @@
                   {
                     "type": "local_districts",
                     "status": "yes",
-                    "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the single transferable vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
+                    "explanation": "Each council has a number of members fixed by law (Waterford City and County, for example, has 32, elected in six areas of 3 to 6 seats). The Minister divides its area into local electoral areas by order, after an independent review whose terms of reference ask for 5 to 7 seats per area (outside Dublin, 3 or 4 in large rural areas) and a population per councillor within 10% of the council's average. With the Single Transferable Vote, candidates tend to focus on their own part of the area, so each councillor answers to particular voters.",
                     "laws": [
                       "lga2001",
                       "lea2018",
@@ -6055,7 +6055,7 @@
                   {
                     "type": "proportional_representation",
                     "status": "yes",
-                    "explanation": "Members are elected by proportional representation with the single transferable vote.",
+                    "explanation": "Members are elected by proportional representation with the Single Transferable Vote.",
                     "laws": [
                       "lga2001",
                       "ler1995"
